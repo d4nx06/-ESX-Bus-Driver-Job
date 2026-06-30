@@ -22,9 +22,6 @@ The system includes GPS routing, stop markers, automatic vehicle spawning, local
 - ox_lib  
 - ox_target  
 - ESX or ox_core  
-- (optional) ox_inventory  
-- locals/de-DE.json & locals/us-EN.json  
-- client.lua, server.lua, config.lua, fxmanifest.lua
 
 ## 🧩 How It Works
 1. Player talks to depot NPC  
