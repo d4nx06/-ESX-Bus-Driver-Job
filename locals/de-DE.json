@@ -3,5 +3,6 @@
     "next_location": "Fahre nun zur nächsten Haltestelle.",
     "back_to_depot": "Fahre nun mit dem Bus zurück zum Depot.",
     "start_bus_route": "Bus Route Starten",
-    "bus_routes": "Bus Routen"
+    "bus_routes": "Bus Routen",
+    "stops": "Haltestellen: "
 }
