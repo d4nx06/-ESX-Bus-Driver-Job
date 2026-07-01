@@ -213,7 +213,7 @@ exports.ox_target:addBoxZone({
                 for i, v in ipairs(Config.Routes) do
                     options[#options+1] = {
                         title = v.name,
-                        description = 'Haltestellen: ' .. #v.stops,
+                        description = locale.stops, #v.stops,
                         onSelect = function()
                             TriggerServerEvent('nyvzx_bus:startRoute', i)
                         end
